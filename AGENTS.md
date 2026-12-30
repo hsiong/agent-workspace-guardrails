@@ -23,6 +23,7 @@
 
 ## Git 提交
 
+- 默认禁止自动 push。仅在用户明确授权推送时，才可向授权的远端推送指定范围内的分支或标签。提交、打 milestone 标签、创建仓库、配置远端和告知仓库已建成都只授权各自对应的操作。
 - 新建 Git 提交时，需要 GitHub 显示 AI 协作者，在提交说明末尾添加 `Co-Authored-By: Claude Opus {newest version} <noreply@anthropic.com>`。这是固定的项目后缀。
 
 ## 项目指令
