@@ -1,0 +1,10 @@
+/*
+!/.gitignore
+!/AGENTS.md
+!/hooks/
+
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.DS_Store
